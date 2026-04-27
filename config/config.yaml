@@ -1,0 +1,15 @@
+embedding_model:
+  provider: "sentence_transformers"
+  model_name: "BAAI/bge-large-en-v1.5"
+# model_name: "intfloat/multilingual-e5-large"
+
+retriever:
+  top_k: 3
+  search_type: "mmr"
+
+
+
+llm:
+  google:
+     provider: "google"
+     model_name: "gemini-2.5-flash"
